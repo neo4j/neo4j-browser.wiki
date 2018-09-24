@@ -1,304 +1,304 @@
 
 ## 3.2.8
 
-- Improve Cypher result rendering performance
+- Improve Cypher result rendering performance PR: [#824](https://github.com/neo4j/neo4j-browser/pull/824)
 
-- Fix username not updating in sidebar when disconnecting
+- Fix username not updating in sidebar when disconnecting PR: [#823](https://github.com/neo4j/neo4j-browser/pull/823)
 
-- Prepare for Neo4j Desktop distribution
+- Prepare for Neo4j Desktop distribution PR: [#825](https://github.com/neo4j/neo4j-browser/pull/825)
 
 
 ## 3.2.7
 
-- Fix `:server switch` bug in Neo4j Desktop environment
+- Fix `:server switch` bug in Neo4j Desktop environment PR: [#822](https://github.com/neo4j/neo4j-browser/pull/822)
 
 
 ## 3.2.6
 
-- Add `:history clear` command
+- Add `:history clear` command PR: [#800](https://github.com/neo4j/neo4j-browser/pull/800)
 
-- Add pagecache hits and misses to plan output
+- Add pagecache hits and misses to plan output PR: [#812](https://github.com/neo4j/neo4j-browser/pull/812)
 
-- Add complete support for bolt+routing://
+- Add complete support for bolt+routing:// PR: [#814](https://github.com/neo4j/neo4j-browser/pull/814)
 
-- Add Neo4j Community Forum link to sidebar
+- Add Neo4j Community Forum link to sidebar PR: [#816](https://github.com/neo4j/neo4j-browser/pull/816)
 
-- Enable users with non reader roles to connect
+- Enable users with non reader roles to connect PR: [#818](https://github.com/neo4j/neo4j-browser/pull/818)
 
 
 ## 3.2.5
 
-- Add toggle for multi statement cypher editor
+- Add toggle for multi statement cypher editor PR: [#793](https://github.com/neo4j/neo4j-browser/pull/793)
 
 
 ## 3.2.3
 
-- Fix editor to handle string literals that contain new lines
+- Fix editor to handle string literals that contain new lines PR: [#794](https://github.com/neo4j/neo4j-browser/pull/794)
 
 
 ## 3.2.2
 
-- Add support for multi-statement execution
+- Add support for multi-statement execution PR: [#722](https://github.com/neo4j/neo4j-browser/pull/722)
 
 
 ## 3.2.1
 
-- Handle changelog url building in disconnected state
+- Handle changelog url building in disconnected state PR: [#787](https://github.com/neo4j/neo4j-browser/pull/787)
 
-- Fix crashing favorites sidebar when using non latin1 characters
+- Fix crashing favorites sidebar when using non latin1 characters PR: [#790](https://github.com/neo4j/neo4j-browser/pull/790)
 
 
 ## 3.2.0
 
-- Fix meta query to be more performant
+- Fix meta query to be more performant PR: [#785](https://github.com/neo4j/neo4j-browser/pull/785)
 
-- Switch to React 16.4
+- Switch to React 16.4 PR: [#784](https://github.com/neo4j/neo4j-browser/pull/784)
 
 
 ## 3.1.15
 
-- Show the total number of nodes and relationships in db meta sidebar
+- Show the total number of nodes and relationships in db meta sidebar PR: [#781](https://github.com/neo4j/neo4j-browser/pull/781)
 
-- Fix issue where neo4j-browser kept allocating more and more disk space
+- Fix issue where neo4j-browser kept allocating more and more disk space PR: [#782](https://github.com/neo4j/neo4j-browser/pull/782)
 
 
 ## 3.1.14
 
-- In guides allow one dynamic field to update multiple elements
+- In guides allow one dynamic field to update multiple elements PR: [#771](https://github.com/neo4j/neo4j-browser/pull/771)
 
-- Fix :style / GraSS regressions
+- Fix :style / GraSS regressions PR: [#772](https://github.com/neo4j/neo4j-browser/pull/772)
 
 
 ## 3.1.13
 
-- Word break long values in db info drawer
+- Word break long values in db info drawer PR: [#766](https://github.com/neo4j/neo4j-browser/pull/766)
 
-- Fix [object Object] output when returning paths with new types
+- Fix [object Object] output when returning paths with new types PR: [#762](https://github.com/neo4j/neo4j-browser/pull/762)
 
-- Add auto refresh to sysinfo frame
+- Add auto refresh to sysinfo frame PR: [#757](https://github.com/neo4j/neo4j-browser/pull/757)
 
-- Fix missing inspector items when spread over more than one line
+- Fix missing inspector items when spread over more than one line PR: [#764](https://github.com/neo4j/neo4j-browser/pull/764)
 
-- Don’t add type hinting quotes on strings in CSV export
+- Don’t add type hinting quotes on strings in CSV export PR: [#767](https://github.com/neo4j/neo4j-browser/pull/767)
 
 
 ## 3.1.12
 
-- Upgrade neo4j-driver to 1.6.1
+- Upgrade neo4j-driver to 1.6.1 PR: [#754](https://github.com/neo4j/neo4j-browser/pull/754)
 
 
 ## 3.1.10
 
-- Show more information on operators in plan output
+- Show more information on operators in plan output PR: [#749](https://github.com/neo4j/neo4j-browser/pull/749)
 
-- Fix docs links in sidebar to point to the connected version
+- Fix docs links in sidebar to point to the connected version PR: [#752](https://github.com/neo4j/neo4j-browser/pull/752)
 
 
 ## 3.1.9
 
-- Upgrade neo4j-driver to 1.6.0
+- Upgrade neo4j-driver to 1.6.0 PR: [#747](https://github.com/neo4j/neo4j-browser/pull/747)
 
-- Render new types correctly in visualization
+- Render new types correctly in visualization PR: [#748](https://github.com/neo4j/neo4j-browser/pull/748)
 
 
 ## 3.1.8
 
-- Add page cache hit ratio to :sysinfo frame
+- Add page cache hit ratio to :sysinfo frame PR: [#713](https://github.com/neo4j/neo4j-browser/pull/713)
 
-- Make every type of Bolt transactions use web workers
+- Make every type of Bolt transactions use web workers PR: [#724](https://github.com/neo4j/neo4j-browser/pull/724)
 
-- Display driver result summary in code view
+- Display driver result summary in code view PR: [#729](https://github.com/neo4j/neo4j-browser/pull/729)
 
-- Display more store sizes if they exist (Neo4j > 3.2)
+- Display more store sizes if they exist (Neo4j > 3.2) PR: [#737](https://github.com/neo4j/neo4j-browser/pull/737)
 
-- Fix Cypher warning position in Warnings View
+- Fix Cypher warning position in Warnings View PR: [#736](https://github.com/neo4j/neo4j-browser/pull/736)
 
-- Support new Neo4j types (Neo4j 3.4)
+- Support new Neo4j types (Neo4j 3.4) PR: [#735](https://github.com/neo4j/neo4j-browser/pull/735)
 
-- Add new param syntax to evaluate against the server
+- Add new param syntax to evaluate against the server PR: [#740](https://github.com/neo4j/neo4j-browser/pull/740)
 
 
 ## 3.1.7
 
-- Fix for clearing local data when not signed in to browser sync
+- Fix for clearing local data when not signed in to browser sync PR: [#719](https://github.com/neo4j/neo4j-browser/pull/719)
 
-- Fix memory leak in background job
+- Fix memory leak in background job PR: [#723](https://github.com/neo4j/neo4j-browser/pull/723)
 
 
 ## 3.1.5
 
-- Sync styling with Browser sync
+- Sync styling with Browser sync PR: [#678](https://github.com/neo4j/neo4j-browser/pull/678)
 
-- Disable editor highlighting with config option
+- Disable editor highlighting with config option PR: [#703](https://github.com/neo4j/neo4j-browser/pull/703)
 
-- Add more detailed error messages for known Browser/OS issues
+- Add more detailed error messages for known Browser/OS issues PR: [#706](https://github.com/neo4j/neo4j-browser/pull/706)
 
-- Use latest released neo4j-driver
+- Use latest released neo4j-driver PR: [#711](https://github.com/neo4j/neo4j-browser/pull/711)
 
-- Fix issue of some queries getting stuck because of the shape of the result
+- Fix issue of some queries getting stuck because of the shape of the result PR: [#708](https://github.com/neo4j/neo4j-browser/pull/708)
 
-- Update :sysinfo to display 'Store sizes' jmx values
+- Update :sysinfo to display 'Store sizes' jmx values PR: [#715](https://github.com/neo4j/neo4j-browser/pull/715)
 
 
 ## 3.1.4
 
-- Fix issue where mapping cypher result to vis would break the app
+- Fix issue where mapping cypher result to vis would break the app PR: [#677](https://github.com/neo4j/neo4j-browser/pull/677)
 
 
 ## 3.1.3
 
-- Enable thread to execute cypher on (web worker)
+- Enable thread to execute cypher on (web worker) PR: [#670](https://github.com/neo4j/neo4j-browser/pull/670)
 
 
 ## 3.1.1
 
-- Show Browser Sync banner when not accepted terms yet
+- Show Browser Sync banner when not accepted terms yet PR: [#669](https://github.com/neo4j/neo4j-browser/pull/669)
 
 
 ## 3.1.0
 
-- Remove escaping of characters in tables views
+- Remove escaping of characters in tables views PR: [#661](https://github.com/neo4j/neo4j-browser/pull/661)
 
-- Add visual feedback when adding new favourite, and enter 'edit favourite' mode.
+- Add visual feedback when adding new favourite, and enter 'edit favourite' mode. PR: [#663](https://github.com/neo4j/neo4j-browser/pull/663)
 
-- Integrate with desktop API
+- Integrate with desktop API PR: [#664](https://github.com/neo4j/neo4j-browser/pull/664)
 
 
 ## 3.0.11
 
-- Fix setting initial password over TLS when encryption is required
+- Fix setting initial password over TLS when encryption is required PR: [#650](https://github.com/neo4j/neo4j-browser/pull/650)
 
-- In query plan: show signature of the procedure that got called
+- In query plan: show signature of the procedure that got called PR: [#654](https://github.com/neo4j/neo4j-browser/pull/654)
 
-- Autologin to Browser Sync and obey server config `browser.allow_outgoing_connections`
+- Autologin to Browser Sync and obey server config `browser.allow_outgoing_connections` PR: [#641](https://github.com/neo4j/neo4j-browser/pull/641)
 
-- In query plan: show the label that has been scanned
+- In query plan: show the label that has been scanned PR: [#655](https://github.com/neo4j/neo4j-browser/pull/655)
 
-- Fix viz bug where boolean captions didn't show up on graph elements
+- Fix viz bug where boolean captions didn't show up on graph elements PR: [#657](https://github.com/neo4j/neo4j-browser/pull/657)
 
-- Add 3rd party LICENSES.txt and NOTICE.txt
+- Add 3rd party LICENSES.txt and NOTICE.txt PR: [#659](https://github.com/neo4j/neo4j-browser/pull/659)
 
 
 ## 3.0.8
 
-- Fix various bugs in editor Cypher parsing
+- Fix various bugs in editor Cypher parsing PR: [#642](https://github.com/neo4j/neo4j-browser/pull/642)
 
-- Fix Browser not being able to run cypher queries when using TLS and self signed certs
+- Fix Browser not being able to run cypher queries when using TLS and self signed certs PR: [#644](https://github.com/neo4j/neo4j-browser/pull/644)
 
 
 ## 3.0.7
 
-- Fix null not rendering in table view results
+- Fix null not rendering in table view results PR: [#633](https://github.com/neo4j/neo4j-browser/pull/633)
 
-- Fix generated query for sidebar meta items named ‘*’
+- Fix generated query for sidebar meta items named ‘*’ PR: [#634](https://github.com/neo4j/neo4j-browser/pull/634)
 
-- Update neo4j-driver to 1.4.0
+- Update neo4j-driver to 1.4.0 PR: [#639](https://github.com/neo4j/neo4j-browser/pull/639)
 
 
 ## 3.0.6
 
-- Fix display of zero length paths
+- Fix display of zero length paths PR: [#604](https://github.com/neo4j/neo4j-browser/pull/604)
 
-- Fix expand/collapse of plan results in all levels
+- Fix expand/collapse of plan results in all levels PR: [#610](https://github.com/neo4j/neo4j-browser/pull/610)
 
-- Fix display of Neo4j integers in Cypher result frames
+- Fix display of Neo4j integers in Cypher result frames PR: [#619](https://github.com/neo4j/neo4j-browser/pull/619)
 
-- Fix cypher result exports
+- Fix cypher result exports PR: [#611](https://github.com/neo4j/neo4j-browser/pull/611)
 
-- Use separate thread for running cypher queries
+- Use separate thread for running cypher queries PR: [#591](https://github.com/neo4j/neo4j-browser/pull/591)
 
-- Fix x overflow in frames with %-width in IE 11
+- Fix x overflow in frames with %-width in IE 11 PR: [#626](https://github.com/neo4j/neo4j-browser/pull/626)
 
-- Add ability to download a query plan as png
+- Add ability to download a query plan as png PR: [#624](https://github.com/neo4j/neo4j-browser/pull/624)
 
-- Sort keys when inspecting nodes
+- Sort keys when inspecting nodes PR: [#630](https://github.com/neo4j/neo4j-browser/pull/630)
 
 
 ## 3.0.5
 
-- Add dark theme
+- Add dark theme PR: [#581](https://github.com/neo4j/neo4j-browser/pull/581)
 
-- Add cluster role, db filename and total store size to sidebar
+- Add cluster role, db filename and total store size to sidebar PR: [#566](https://github.com/neo4j/neo4j-browser/pull/566)
 
-- Introduce fetching client configuration from a remote JSON file
+- Introduce fetching client configuration from a remote JSON file PR: [#552](https://github.com/neo4j/neo4j-browser/pull/552)
 
-- Only display truthy connection data in the browser title
+- Only display truthy connection data in the browser title PR: [#585](https://github.com/neo4j/neo4j-browser/pull/585)
 
-- Fix sluggish experience when having hundreds of thousands meta items
+- Fix sluggish experience when having hundreds of thousands meta items PR: [#595](https://github.com/neo4j/neo4j-browser/pull/595)
 
-- Add support for setting browser `:config` with objects
+- Add support for setting browser `:config` with objects PR: [#594](https://github.com/neo4j/neo4j-browser/pull/594)
 
-- Fix app break when no events in UDC state
+- Fix app break when no events in UDC state PR: [#598](https://github.com/neo4j/neo4j-browser/pull/598)
 
-- Save/Edit favorite in editor
+- Save/Edit favorite in editor PR: [#593](https://github.com/neo4j/neo4j-browser/pull/593)
 
-- Bring back `:style` command
+- Bring back `:style` command PR: [#602](https://github.com/neo4j/neo4j-browser/pull/602)
 
-- Honor url whitelist when fetching remote grass files
+- Honor url whitelist when fetching remote grass files PR: [#600](https://github.com/neo4j/neo4j-browser/pull/600)
 
-- Fixes mapping issue when using :sysinfo with HA
+- Fixes mapping issue when using :sysinfo with HA PR: [#599](https://github.com/neo4j/neo4j-browser/pull/599)
 
-- Don't add repeated executed commands to history
+- Don't add repeated executed commands to history PR: [#609](https://github.com/neo4j/neo4j-browser/pull/609)
 
 
 ## 3.0.4
 
-- Parse server config duration strings correctly
+- Parse server config duration strings correctly PR: [#563](https://github.com/neo4j/neo4j-browser/pull/563)
 
 
 ## 3.0.2
 
-- Define URL to connect to with URL param 'connectURL'
+- Define URL to connect to with URL param 'connectURL' PR: [#500](https://github.com/neo4j/neo4j-browser/pull/500)
 
-- Fix slow loading of user and system info in database drawer
+- Fix slow loading of user and system info in database drawer PR: [#497](https://github.com/neo4j/neo4j-browser/pull/497)
 
-- Fix editor error when writing Cypher LOAD CSV or referencing non existing indexes
+- Fix editor error when writing Cypher LOAD CSV or referencing non existing indexes PR: [#517](https://github.com/neo4j/neo4j-browser/pull/517)
 
-- Read and act on server config retain_connection_credentials
+- Read and act on server config retain_connection_credentials PR: [#498](https://github.com/neo4j/neo4j-browser/pull/498)
 
-- Fix failure to parse server config browser.remote_content_hostname_whitelist
+- Fix failure to parse server config browser.remote_content_hostname_whitelist PR: [#521](https://github.com/neo4j/neo4j-browser/pull/521)
 
-- Make the Browser commands case insensitive
+- Make the Browser commands case insensitive PR: [#524](https://github.com/neo4j/neo4j-browser/pull/524)
 
-- Fix missing scrollbars in left drawer in some web browsers
+- Fix missing scrollbars in left drawer in some web browsers PR: [#523](https://github.com/neo4j/neo4j-browser/pull/523)
 
-- Style table view and just show relevant information
+- Style table view and just show relevant information PR: [#516](https://github.com/neo4j/neo4j-browser/pull/516)
 
-- Backtick meta items in auto generated queries from drawer
+- Backtick meta items in auto generated queries from drawer PR: [#536](https://github.com/neo4j/neo4j-browser/pull/536)
 
-- Fix login for restricted users
+- Fix login for restricted users PR: [#537](https://github.com/neo4j/neo4j-browser/pull/537)
 
-- Fix broken elapsed time in :queries frame
+- Fix broken elapsed time in :queries frame PR: [#538](https://github.com/neo4j/neo4j-browser/pull/538)
 
-- Present total db hits and time stats in PROFILE View
+- Present total db hits and time stats in PROFILE View PR: [#534](https://github.com/neo4j/neo4j-browser/pull/534)
 
-- Bring back `:server status` command.
+- Bring back `:server status` command. PR: [#532](https://github.com/neo4j/neo4j-browser/pull/532)
 
-- Escape backticks in meta item queries
+- Escape backticks in meta item queries PR: [#549](https://github.com/neo4j/neo4j-browser/pull/549)
 
-- Fix for sensitive dropdown menu closing too easy
+- Fix for sensitive dropdown menu closing too easy PR: [#545](https://github.com/neo4j/neo4j-browser/pull/545)
 
-- Fix indicator being at start of line in error messages
+- Fix indicator being at start of line in error messages PR: [#544](https://github.com/neo4j/neo4j-browser/pull/544)
 
-- Update document title with connected username and host
+- Update document title with connected username and host PR: [#546](https://github.com/neo4j/neo4j-browser/pull/546)
 
-- Listen for config maxFrames and enforce that limit in stream
+- Listen for config maxFrames and enforce that limit in stream PR: [#541](https://github.com/neo4j/neo4j-browser/pull/541)
 
-- Add support for handling multiple commands from browser.post_connect_cmd
+- Add support for handling multiple commands from browser.post_connect_cmd PR: [#548](https://github.com/neo4j/neo4j-browser/pull/548)
 
-- Limit number of meta items shown in db drawer
+- Limit number of meta items shown in db drawer PR: [#550](https://github.com/neo4j/neo4j-browser/pull/550)
 
-- Try to fetch guide remotely if not found locally
+- Try to fetch guide remotely if not found locally PR: [#483](https://github.com/neo4j/neo4j-browser/pull/483)
 
-- Add slider to text view statusbar
+- Add slider to text view statusbar PR: [#540](https://github.com/neo4j/neo4j-browser/pull/540)
 
-- Fix unstable guide pagination
+- Fix unstable guide pagination PR: [#555](https://github.com/neo4j/neo4j-browser/pull/555)
 
-- Fix :help input with space
+- Fix :help input with space PR: [#554](https://github.com/neo4j/neo4j-browser/pull/554)
 
-- Fix for collected graph items now showing up in viz
+- Fix for collected graph items now showing up in viz PR: [#531](https://github.com/neo4j/neo4j-browser/pull/531)
 
-- Fix missing auth headers on local `:GET`, `:POST` etc command requests
+- Fix missing auth headers on local `:GET`, `:POST` etc command requests PR: [#559](https://github.com/neo4j/neo4j-browser/pull/559)
 
-- Fix cursor sometimes resetting to start position
+- Fix cursor sometimes resetting to start position PR: [#561](https://github.com/neo4j/neo4j-browser/pull/561)
 
