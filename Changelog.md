@@ -1,4 +1,11 @@
 
+## 3.2.9
+
+- Fetch fresh version of remote guides on every request PR: [#828](https://github.com/neo4j/neo4j-browser/pull/828)
+
+- Fix issue where editor buttons would overflow the viewport PR: [#827](https://github.com/neo4j/neo4j-browser/pull/827)
+
+
 ## 3.2.8
 
 - Improve Cypher result rendering performance PR: [#824](https://github.com/neo4j/neo4j-browser/pull/824)
