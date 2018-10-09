@@ -1,4 +1,15 @@
 
+## 3.2.10
+
+- Fix neo4j-browser not working properly when db auth is disabled PR: [#832](https://github.com/neo4j/neo4j-browser/pull/832)
+
+- Fix rare neo4j-browser crash when clicking on yellow Cypher warning triangle PR: [#834](https://github.com/neo4j/neo4j-browser/pull/834) Issue(s): #831
+
+- Future proof Neo4j Desktop integration by using the `url` field in connection info. PR: [#833](https://github.com/neo4j/neo4j-browser/pull/833)
+
+- Fix crashing `:queries` frame in clustered environments when all members couldn't be reached PR: [#835](https://github.com/neo4j/neo4j-browser/pull/835)
+
+
 ## 3.2.9
 
 - Fetch fresh version of remote guides on every request PR: [#828](https://github.com/neo4j/neo4j-browser/pull/828)
