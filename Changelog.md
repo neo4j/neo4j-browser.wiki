@@ -1,4 +1,29 @@
 
+## 3.2.11
+
+- Introduce experimental features section in Settings PR: [#837](https://github.com/neo4j/neo4j-browser/pull/837)
+
+- Enable fullscreen ability for `:queries` frame PR: [#838](https://github.com/neo4j/neo4j-browser/pull/838)
+
+- Update icons PR: [#829](https://github.com/neo4j/neo4j-browser/pull/829)
+
+- Fix auto-completed relationships not showing in viz legend on first render PR: [#840](https://github.com/neo4j/neo4j-browser/pull/840)
+
+- Fix nested :params bug PR: [#843](https://github.com/neo4j/neo4j-browser/pull/843) Issue(s): https://github.com/neo4j/neo4j-browser/issues/645
+
+- Update neo4j-driver to 1.7 and send transaction metadata with Cypher queries PR: [#848](https://github.com/neo4j/neo4j-browser/pull/848)
+
+- Fix stream rendering issues in IE 11 PR: [#851](https://github.com/neo4j/neo4j-browser/pull/851)
+
+- Add `Order` to plan output if it exists PR: [#852](https://github.com/neo4j/neo4j-browser/pull/852)
+
+- Let the configuration initCmd be empty PR: [#850](https://github.com/neo4j/neo4j-browser/pull/850) Issue(s): https://github.com/neo4j/neo4j-browser/issues/780
+
+- Show message if neo4j-browser is opened without an active graph in a Neo4j Desktop environment PR: [#856](https://github.com/neo4j/neo4j-browser/pull/856)
+
+- Update links to documentation in the docs sidebar PR: [#854](https://github.com/neo4j/neo4j-browser/pull/854)
+
+
 ## 3.2.10
 
 - Fix neo4j-browser not working properly when db auth is disabled PR: [#832](https://github.com/neo4j/neo4j-browser/pull/832)
