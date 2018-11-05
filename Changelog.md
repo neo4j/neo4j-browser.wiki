@@ -1,4 +1,11 @@
 
+## 3.2.12
+
+- Add support for GraSS selectors (node labels and rel types) containing a `.` PR: [#859](https://github.com/neo4j/neo4j-browser/pull/859) Issue(s): https://github.com/neo4j/neo4j-browser/issues/809
+
+- Remote guides - resovle config ’*’ to default whitelist PR: [#860](https://github.com/neo4j/neo4j-browser/pull/860)
+
+
 ## 3.2.11
 
 - Introduce experimental features section in Settings PR: [#837](https://github.com/neo4j/neo4j-browser/pull/837)
