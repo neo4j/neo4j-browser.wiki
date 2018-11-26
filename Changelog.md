@@ -1,4 +1,19 @@
 
+## 3.2.14
+
+- New format for tx metadata for logs PR: [#861](https://github.com/neo4j/neo4j-browser/pull/861)
+
+- Fix application crash when killing a query from `:queries` frame PR: [#862](https://github.com/neo4j/neo4j-browser/pull/862)
+
+- Fix (extremely) slow data parsing in certain cases PR: [#875](https://github.com/neo4j/neo4j-browser/pull/875) Issue(s): https://github.com/neo4j/neo4j-browser/issues/873
+
+- Replace and add more viz styling colors PR: [#878](https://github.com/neo4j/neo4j-browser/pull/878)
+
+- Collapse manually expanded nodes in the viz PR: [#877](https://github.com/neo4j/neo4j-browser/pull/877) Issue(s): https://github.com/neo4j/neo4j-browser/issues/867, https://github.com/neo4j/neo4j-browser/issues/684
+
+- Upgrade neo4j-driver to 1.7.2 PR: [#879](https://github.com/neo4j/neo4j-browser/pull/879)
+
+
 ## 3.2.12
 
 - Add support for GraSS selectors (node labels and rel types) containing a `.` PR: [#859](https://github.com/neo4j/neo4j-browser/pull/859) Issue(s): https://github.com/neo4j/neo4j-browser/issues/809
