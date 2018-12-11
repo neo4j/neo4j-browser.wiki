@@ -1,4 +1,9 @@
 
+## 3.2.15
+
+- Support deep links via Neo4j Desktop PR: [#880](https://github.com/neo4j/neo4j-browser/pull/880)
+
+
 ## 3.2.14
 
 - New format for tx metadata for logs PR: [#861](https://github.com/neo4j/neo4j-browser/pull/861)
