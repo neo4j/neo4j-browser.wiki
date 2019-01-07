@@ -1,4 +1,17 @@
 
+## 3.2.16
+
+- Support Neo4j Kerberos auth when in a Neo4j Desktop environment PR: [#863](https://github.com/neo4j/neo4j-browser/pull/863)
+
+- Fix `:help keys` in dark mode PR: [#891](https://github.com/neo4j/neo4j-browser/pull/891) Issue(s): https://github.com/neo4j/neo4j-browser/issues/889
+
+- Add link `:server user list` to admin section of db sidebar PR: [#893](https://github.com/neo4j/neo4j-browser/pull/893)
+
+- Fix hidden error on re-run when going from success -> error result PR: [#890](https://github.com/neo4j/neo4j-browser/pull/890)
+
+- Keep bolt connections alive in web workers PR: [#888](https://github.com/neo4j/neo4j-browser/pull/888)
+
+
 ## 3.2.15
 
 - Support deep links via Neo4j Desktop PR: [#880](https://github.com/neo4j/neo4j-browser/pull/880)
