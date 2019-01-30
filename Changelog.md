@@ -1,4 +1,13 @@
 
+## 3.2.17
+
+- Use less resource intensive background requests PR: [#898](https://github.com/neo4j/neo4j-browser/pull/898)
+
+- Fix `[object Object]` for integers in viz for  PathSegments PR: [#897](https://github.com/neo4j/neo4j-browser/pull/897)
+
+- Fix user management UI in Community Edition PR: [#900](https://github.com/neo4j/neo4j-browser/pull/900) Issue(s): https://github.com/neo4j/neo4j-browser/issues/899
+
+
 ## 3.2.16
 
 - Support Neo4j Kerberos auth when in a Neo4j Desktop environment PR: [#863](https://github.com/neo4j/neo4j-browser/pull/863)
