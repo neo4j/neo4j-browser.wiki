@@ -1,4 +1,11 @@
 
+## 3.2.20
+
+- Escape auto-completed labels, types and property keys in editor. PR: [#926](https://github.com/neo4j/neo4j-browser/pull/926)
+
+- Upgrade to neo4j-driver version 1.7.4 PR: [#930](https://github.com/neo4j/neo4j-browser/pull/930)
+
+
 ## 3.2.19
 
 - Block background queries until the prev is finished PR: [#914](https://github.com/neo4j/neo4j-browser/pull/914)
