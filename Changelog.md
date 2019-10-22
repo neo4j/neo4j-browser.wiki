@@ -1,4 +1,27 @@
 
+## 3.2.21
+
+- Drag and drop cypher and grass files anywhere to import PR: [#936](https://github.com/neo4j/neo4j-browser/pull/936)
+
+- Upgrade neo4j-driver to 1.7.5 PR: [#938](https://github.com/neo4j/neo4j-browser/pull/938)
+
+- Detect operating enviromentments more generically PR: [#937](https://github.com/neo4j/neo4j-browser/pull/937)
+
+- Handle Infinity and -Infinity results correctly  PR: [#950](https://github.com/neo4j/neo4j-browser/pull/950)
+
+- Now displaying clickable urls in table and graph views PR: [#952](https://github.com/neo4j/neo4j-browser/pull/952)
+
+- Export :history PR: [#954](https://github.com/neo4j/neo4j-browser/pull/954)
+
+- Give user more connection feedback + add connection timeout configuration PR: [#955](https://github.com/neo4j/neo4j-browser/pull/955)
+
+- Export query result records as JSON PR: [#957](https://github.com/neo4j/neo4j-browser/pull/957)
+
+- Support additional `:param` definition. See `:help params` in neo4j-browser for instructions. PR: [#962](https://github.com/neo4j/neo4j-browser/pull/962)
+
+- UI fixes on `:server user add` and `:server user list` commands PR: [#974](https://github.com/neo4j/neo4j-browser/pull/974)
+
+
 ## 3.2.20
 
 - Escape auto-completed labels, types and property keys in editor. PR: [#926](https://github.com/neo4j/neo4j-browser/pull/926)
