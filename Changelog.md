@@ -1,4 +1,11 @@
 
+## 3.2.22
+
+- Use GraphQL version of Relate-API when available (in Neo4j Desktop) PR: [#969](https://github.com/neo4j/neo4j-browser/pull/969)
+
+- Fix regression in `write-code` guide name PR: [#977](https://github.com/neo4j/neo4j-browser/pull/977)
+
+
 ## 3.2.21
 
 - Drag and drop cypher and grass files anywhere to import PR: [#936](https://github.com/neo4j/neo4j-browser/pull/936)
