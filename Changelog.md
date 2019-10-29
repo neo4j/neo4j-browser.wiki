@@ -1,4 +1,14 @@
 
+## 3.2.24
+
+- Request discovery endpoint in cloud env PR: [#981](https://github.com/neo4j/neo4j-browser/pull/981)
+
+
+## 3.2.23
+
+- Revert "Use GraphQL version of Relate-API when available (in Neo4j Desktop)" PR: [#978](https://github.com/neo4j/neo4j-browser/pull/978)
+
+
 ## 3.2.22
 
 - Use GraphQL version of Relate-API when available (in Neo4j Desktop) PR: [#969](https://github.com/neo4j/neo4j-browser/pull/969)
