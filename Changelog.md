@@ -1,4 +1,9 @@
 
+## 3.2.25
+
+- More robust `:server change-password` in a clustered system PR: [#980](https://github.com/neo4j/neo4j-browser/pull/980)
+
+
 ## 3.2.24
 
 - Request discovery endpoint in cloud env PR: [#981](https://github.com/neo4j/neo4j-browser/pull/981)
