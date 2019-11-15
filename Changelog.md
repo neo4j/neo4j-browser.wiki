@@ -1,4 +1,15 @@
 
+## 3.2.26
+
+- Fix various UI glitches PR: [#984](https://github.com/neo4j/neo4j-browser/pull/984)
+
+- Don’t auto-connect without credentials PR: [#985](https://github.com/neo4j/neo4j-browser/pull/985)
+
+- Bring back JSON data export PR: [#986](https://github.com/neo4j/neo4j-browser/pull/986)
+
+- Fix "Force password change" on `:server user add` PR: [#987](https://github.com/neo4j/neo4j-browser/pull/987)
+
+
 ## 3.2.25
 
 - More robust `:server change-password` in a clustered system PR: [#980](https://github.com/neo4j/neo4j-browser/pull/980)
