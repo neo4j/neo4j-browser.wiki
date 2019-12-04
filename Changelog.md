@@ -1,4 +1,17 @@
 
+## 4.0.0
+
+- Various small improvements to sysinfo PR: [#975](https://github.com/neo4j/neo4j-browser/pull/975)
+
+- Enable database switching with `:use xx` in multi-statement command PR: [#993](https://github.com/neo4j/neo4j-browser/pull/993)
+
+- Bump to neo4j-driver to version 4.0.0-rc1 PR: [#1000](https://github.com/neo4j/neo4j-browser/pull/1000)
+
+- Fix errors in community edition PR: [#999](https://github.com/neo4j/neo4j-browser/pull/999)
+
+- Make neo4j-browser compatible with future versions of Neo4j PR: [#1001](https://github.com/neo4j/neo4j-browser/pull/1001)
+
+
 ## 3.2.26
 
 - Fix various UI glitches PR: [#984](https://github.com/neo4j/neo4j-browser/pull/984)
