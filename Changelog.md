@@ -1,5 +1,5 @@
 
-## 4.0.0
+## 4.0.1
 
 - Only show each database once in :dbs output PR: [#1006](https://github.com/neo4j/neo4j-browser/pull/1006)
 
