@@ -1,6 +1,15 @@
 
 ## 4.0.0
 
+- Only show each database once in :dbs output PR: [#1006](https://github.com/neo4j/neo4j-browser/pull/1006)
+
+- Check if db exists before switching to it, throw if not PR: [#1007](https://github.com/neo4j/neo4j-browser/pull/1007)
+
+- Update neo4j-driver to 4.0.0 PR: [#1009](https://github.com/neo4j/neo4j-browser/pull/1009)
+
+
+## 4.0.0
+
 - Various small improvements to sysinfo PR: [#975](https://github.com/neo4j/neo4j-browser/pull/975)
 
 - Enable database switching with `:use xx` in multi-statement command PR: [#993](https://github.com/neo4j/neo4j-browser/pull/993)
@@ -10,6 +19,12 @@
 - Fix errors in community edition PR: [#999](https://github.com/neo4j/neo4j-browser/pull/999)
 
 - Make neo4j-browser compatible with future versions of Neo4j PR: [#1001](https://github.com/neo4j/neo4j-browser/pull/1001)
+
+- Only show each database once in :dbs output PR: [#1006](https://github.com/neo4j/neo4j-browser/pull/1006)
+
+- Check if db exists before switching to it, throw if not PR: [#1007](https://github.com/neo4j/neo4j-browser/pull/1007)
+
+- Update neo4j-driver to 4.0.0 PR: [#1009](https://github.com/neo4j/neo4j-browser/pull/1009)
 
 
 ## 3.2.26
