@@ -1,4 +1,39 @@
 
+## 4.0.2
+
+- Prefer `bolt_routing` URL from discovery if it exists PR: [#1012](https://github.com/neo4j/neo4j-browser/pull/1012)
+
+- Format node/relationship counts in sidebar, inspector and legend PR: [#1008](https://github.com/neo4j/neo4j-browser/pull/1008) Issue(s): #953
+
+- Update SchemaFrame styling PR: [#1013](https://github.com/neo4j/neo4j-browser/pull/1013)
+
+- User feedback running system commands PR: [#1017](https://github.com/neo4j/neo4j-browser/pull/1017)
+
+- Fix versioned links to external docs PR: [#1019](https://github.com/neo4j/neo4j-browser/pull/1019)
+
+- Suggest strong passwords in change-password frame PR: [#1010](https://github.com/neo4j/neo4j-browser/pull/1010)
+
+- Update neo4j-driver to 4.0.1 PR: [#1022](https://github.com/neo4j/neo4j-browser/pull/1022)
+
+- Query plans view expanded by default PR: [#1020](https://github.com/neo4j/neo4j-browser/pull/1020)
+
+- Fix bug where `NaN` was displayed as `null` in result view PR: [#1026](https://github.com/neo4j/neo4j-browser/pull/1026)
+
+- Add new Cypher syntax to `:help cypher` PR: [#1027](https://github.com/neo4j/neo4j-browser/pull/1027)
+
+- Fixes viz bug when expand -> dismiss -> expand nodes. PR: [#1031](https://github.com/neo4j/neo4j-browser/pull/1031) Issue(s): #905
+
+- Add URL param support for populating editor with Cypher and parameters PR: [#956](https://github.com/neo4j/neo4j-browser/pull/956)
+
+- Fix `:param` when returning an implicit object with newlines PR: [#1040](https://github.com/neo4j/neo4j-browser/pull/1040)
+
+- Use GraphQL version of Relate-API when available (in Neo4j Desktop) PR: [#979](https://github.com/neo4j/neo4j-browser/pull/979)
+
+- Fix indexes not showing on 4.0 with the `:schema` command PR: [#1041](https://github.com/neo4j/neo4j-browser/pull/1041)
+
+- Allow database names to be escaped with back ticks with the `:use` command PR: [#1042](https://github.com/neo4j/neo4j-browser/pull/1042)
+
+
 ## 4.0.1
 
 - Only show each database once in :dbs output PR: [#1006](https://github.com/neo4j/neo4j-browser/pull/1006)
@@ -14,17 +49,9 @@
 
 - Enable database switching with `:use xx` in multi-statement command PR: [#993](https://github.com/neo4j/neo4j-browser/pull/993)
 
-- Bump to neo4j-driver to version 4.0.0-rc1 PR: [#1000](https://github.com/neo4j/neo4j-browser/pull/1000)
-
 - Fix errors in community edition PR: [#999](https://github.com/neo4j/neo4j-browser/pull/999)
 
 - Make neo4j-browser compatible with future versions of Neo4j PR: [#1001](https://github.com/neo4j/neo4j-browser/pull/1001)
-
-- Only show each database once in :dbs output PR: [#1006](https://github.com/neo4j/neo4j-browser/pull/1006)
-
-- Check if db exists before switching to it, throw if not PR: [#1007](https://github.com/neo4j/neo4j-browser/pull/1007)
-
-- Update neo4j-driver to 4.0.0 PR: [#1009](https://github.com/neo4j/neo4j-browser/pull/1009)
 
 
 ## 3.2.26
