@@ -1,4 +1,17 @@
 
+## 4.0.3
+
+- Use best practices driver transaction functions by default PR: [#1048](https://github.com/neo4j/neo4j-browser/pull/1048)
+
+- Fix HTML rendering issues on query results PR: [#1054](https://github.com/neo4j/neo4j-browser/pull/1054)
+
+- Correct tab order in change password form PR: [#1055](https://github.com/neo4j/neo4j-browser/pull/1055)
+
+- Make node 12 the default (using .nvmrc file) build env PR: [#1058](https://github.com/neo4j/neo4j-browser/pull/1058)
+
+- Add `:help auto` + link to it from relevant errors and docs PR: [#1057](https://github.com/neo4j/neo4j-browser/pull/1057)
+
+
 ## 4.0.2
 
 - Prefer `bolt_routing` URL from discovery if it exists PR: [#1012](https://github.com/neo4j/neo4j-browser/pull/1012)
