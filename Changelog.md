@@ -1,4 +1,13 @@
 
+## 4.0.5
+
+- Fix reacting to deep links when in Neo4j Desktop environment PR: [#1062](https://github.com/neo4j/neo4j-browser/pull/1062)
+
+- Fix re-run for Cypher queries to target original DB PR: [#1061](https://github.com/neo4j/neo4j-browser/pull/1061)
+
+- Fix scroll to top bug when a frame was deleted PR: [#1065](https://github.com/neo4j/neo4j-browser/pull/1065)
+
+
 ## 4.0.3
 
 - Use best practices driver transaction functions by default PR: [#1048](https://github.com/neo4j/neo4j-browser/pull/1048)
