@@ -1,4 +1,13 @@
 
+## 4.0.6
+
+- Auto-run `:play` commands when sent with URL params (deep-link) PR: [#1072](https://github.com/neo4j/neo4j-browser/pull/1072)
+
+- Reuse `:help` and `:play` frames by building frame stacks from internal link clicks PR: [#1074](https://github.com/neo4j/neo4j-browser/pull/1074)
+
+- Style start frame to look better in different resolutions PR: [#1075](https://github.com/neo4j/neo4j-browser/pull/1075)
+
+
 ## 4.0.5
 
 - Fix reacting to deep links when in Neo4j Desktop environment PR: [#1062](https://github.com/neo4j/neo4j-browser/pull/1062)
