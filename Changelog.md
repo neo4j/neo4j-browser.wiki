@@ -1,4 +1,9 @@
 
+## 4.0.7
+
+- Fix initial load behavior when opened in Neo4j Desktop without an active db. PR: [#1086](https://github.com/neo4j/neo4j-browser/pull/1086)
+
+
 ## 4.0.6
 
 - Auto-run `:play` commands when sent with URL params (deep-link) PR: [#1072](https://github.com/neo4j/neo4j-browser/pull/1072)
