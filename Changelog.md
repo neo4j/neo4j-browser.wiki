@@ -1,4 +1,15 @@
 
+## 4.0.8
+
+- Enable multi statement mode in editor by default PR: [#1089](https://github.com/neo4j/neo4j-browser/pull/1089)
+
+- Use new plan field ‘Details’ to plan visualization PR: [#1092](https://github.com/neo4j/neo4j-browser/pull/1092)
+
+- Fix so browser doesn't execute meta query on system db PR: [#1094](https://github.com/neo4j/neo4j-browser/pull/1094)
+
+- More reliable connection status check PR: [#1096](https://github.com/neo4j/neo4j-browser/pull/1096)
+
+
 ## 4.0.7
 
 - Fix initial load behavior when opened in Neo4j Desktop without an active db. PR: [#1086](https://github.com/neo4j/neo4j-browser/pull/1086)
