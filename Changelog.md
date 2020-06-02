@@ -1,9 +1,30 @@
 
+## 4.0.9
+
+- Support new bolt schemes PR: [#1098](https://github.com/neo4j/neo4j-browser/pull/1098)
+
+- Add sidebar links to browser release, changelog, and developer pages PR: [#1101](https://github.com/neo4j/neo4j-browser/pull/1101)
+
+- Fix reading `username` from connectURL param PR: [#1102](https://github.com/neo4j/neo4j-browser/pull/1102)
+
+- Add re-run button to all frame types PR: [#1104](https://github.com/neo4j/neo4j-browser/pull/1104)
+
+- Fix auth scheme error from driver when auth is disabled + reflect auth status on `:server connect` frame` PR: [#1103](https://github.com/neo4j/neo4j-browser/pull/1103)
+
+- Fix sending tx metadata with each query PR: [#1106](https://github.com/neo4j/neo4j-browser/pull/1106)
+
+- Fix only executing relevant background queries (auth, cluster) PR: [#1107](https://github.com/neo4j/neo4j-browser/pull/1107)
+
+- Add a more performant result table PR: [#1090](https://github.com/neo4j/neo4j-browser/pull/1090)
+
+- Add memory allocation to plan output if provided by Neo4j PR: [#1111](https://github.com/neo4j/neo4j-browser/pull/1111)
+
+
 ## 4.0.8
 
 - Enable multi statement mode in editor by default PR: [#1089](https://github.com/neo4j/neo4j-browser/pull/1089)
 
-- Use new plan field ‘Details’ to plan visualization PR: [#1092](https://github.com/neo4j/neo4j-browser/pull/1092)
+- Use new plan field ‘Details’ to plan visualization (for Neo4j versions where it exists) PR: [#1092](https://github.com/neo4j/neo4j-browser/pull/1092)
 
 - Fix so browser doesn't execute meta query on system db PR: [#1094](https://github.com/neo4j/neo4j-browser/pull/1094)
 
