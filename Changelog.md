@@ -1,4 +1,9 @@
 
+## 4.0.10
+
+- Fix: Display large integers in new table correctly PR: [#1116](https://github.com/neo4j/neo4j-browser/pull/1116)
+
+
 ## 4.0.9
 
 - Support new bolt schemes PR: [#1098](https://github.com/neo4j/neo4j-browser/pull/1098)
