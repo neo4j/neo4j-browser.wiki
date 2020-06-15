@@ -1,4 +1,9 @@
 
+## 4.0.11
+
+- Fix reading server configuration with the `PUBLIC` user role PR: [#1121](https://github.com/neo4j/neo4j-browser/pull/1121)
+
+
 ## 4.0.10
 
 - Fix: Display large integers in new table correctly PR: [#1116](https://github.com/neo4j/neo4j-browser/pull/1116)
