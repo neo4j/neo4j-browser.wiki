@@ -1,4 +1,17 @@
 
+## 4.1.0
+
+- Vertical align result table cell values at row top PR: [#1123](https://github.com/neo4j/neo4j-browser/pull/1123)
+
+- Update the UI color schemes (dark, light, contrast) PR: [#1122](https://github.com/neo4j/neo4j-browser/pull/1122)
+
+- Upgrade neo4j-driver to 4.1.0 PR: [#1125](https://github.com/neo4j/neo4j-browser/pull/1125)
+
+- Mdx guide support PR: [#1105](https://github.com/neo4j/neo4j-browser/pull/1105)
+
+- Fix integer rendering in table recursively + JSON export PR: [#1126](https://github.com/neo4j/neo4j-browser/pull/1126)
+
+
 ## 4.0.11
 
 - Fix reading server configuration with the `PUBLIC` user role PR: [#1121](https://github.com/neo4j/neo4j-browser/pull/1121)
@@ -6,7 +19,7 @@
 
 ## 4.0.10
 
-- Fix: Display large integers in new table correctly PR: [#1116](https://github.com/neo4j/neo4j-browser/pull/1116)
+- Fix displaying large integers in new table correctly PR: [#1116](https://github.com/neo4j/neo4j-browser/pull/1116)
 
 
 ## 4.0.9
@@ -19,7 +32,7 @@
 
 - Add re-run button to all frame types PR: [#1104](https://github.com/neo4j/neo4j-browser/pull/1104)
 
-- Fix auth scheme error from driver when auth is disabled + reflect auth status on `:server connect` frame` PR: [#1103](https://github.com/neo4j/neo4j-browser/pull/1103)
+- Fix auth scheme error from driver when auth is disabled + reflect auth status on `:server connect` frame PR: [#1103](https://github.com/neo4j/neo4j-browser/pull/1103)
 
 - Fix sending tx metadata with each query PR: [#1106](https://github.com/neo4j/neo4j-browser/pull/1106)
 
