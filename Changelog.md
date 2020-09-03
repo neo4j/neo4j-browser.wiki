@@ -1,4 +1,27 @@
 
+## 4.1.1
+
+- Update change password form to avoid overlap with password manager icons PR: [#1134](https://github.com/neo4j/neo4j-browser/pull/1134)
+
+- Fix comment issue in multi statement commands PR: [#1140](https://github.com/neo4j/neo4j-browser/pull/1140)
+
+- Update UX on :style usage PR: [#1141](https://github.com/neo4j/neo4j-browser/pull/1141)
+
+- Fix text position in GraphComponent for rtl languages PR: [#1145](https://github.com/neo4j/neo4j-browser/pull/1145)
+
+- Improve editor view sizes (single-line, card view and fullscreen) PR: [#1155](https://github.com/neo4j/neo4j-browser/pull/1155)
+
+- Add multi statement query warning when multi statement is disabled PR: [#1157](https://github.com/neo4j/neo4j-browser/pull/1157)
+
+- Make editor a frame that has control buttons PR: [#1159](https://github.com/neo4j/neo4j-browser/pull/1159)
+
+- Shortcuts PR: [#1161](https://github.com/neo4j/neo4j-browser/pull/1161)
+
+- Fix fullscreen issue in safari PR: [#1167](https://github.com/neo4j/neo4j-browser/pull/1167)
+
+- Recognize new Neo4j Aura editions PR: [#1168](https://github.com/neo4j/neo4j-browser/pull/1168)
+
+
 ## 4.1.0
 
 - Vertical align result table cell values at row top PR: [#1123](https://github.com/neo4j/neo4j-browser/pull/1123)
