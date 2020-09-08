@@ -1,4 +1,11 @@
 
+## 4.1.2
+
+- Re-add esc as shortcut PR: [#1187](https://github.com/neo4j/neo4j-browser/pull/1187)
+
+- Clear resets favorite PR: [#1189](https://github.com/neo4j/neo4j-browser/pull/1189)
+
+
 ## 4.1.1
 
 - Update change password form to avoid overlap with password manager icons PR: [#1134](https://github.com/neo4j/neo4j-browser/pull/1134)
