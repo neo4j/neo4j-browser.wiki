@@ -1,4 +1,15 @@
 
+## 4.1.3
+
+- Add useragent when to neo4j-driver config PR: [#1195](https://github.com/neo4j/neo4j-browser/pull/1195)
+
+- Info about lack of some data in sysinfo for non-legacy community version PR: [#1208](https://github.com/neo4j/neo4j-browser/pull/1208)
+
+- Initial Monaco Editor implementation PR: [#1213](https://github.com/neo4j/neo4j-browser/pull/1213)
+
+- Do not store connection passwords in local storage before receiving neo4j config PR: [#1219](https://github.com/neo4j/neo4j-browser/pull/1219)
+
+
 ## 4.1.2
 
 - Re-add esc as shortcut PR: [#1187](https://github.com/neo4j/neo4j-browser/pull/1187)
@@ -22,7 +33,7 @@
 
 - Make editor a frame that has control buttons PR: [#1159](https://github.com/neo4j/neo4j-browser/pull/1159)
 
-- Shortcuts PR: [#1161](https://github.com/neo4j/neo4j-browser/pull/1161)
+- Add new keyboard shortcut to toggle editor full-screen PR: [#1161](https://github.com/neo4j/neo4j-browser/pull/1161)
 
 - Fix fullscreen issue in safari PR: [#1167](https://github.com/neo4j/neo4j-browser/pull/1167)
 
