@@ -3,9 +3,17 @@
 
 - Add useragent when to neo4j-driver config PR: [#1195](https://github.com/neo4j/neo4j-browser/pull/1195)
 
+- Add support for browser.remote_content_hostname_allowlist PR: [#1196](https://github.com/neo4j/neo4j-browser/pull/1196)
+
+- Update :server connect form to pick database PR: [#1194](https://github.com/neo4j/neo4j-browser/pull/1194)
+
 - Info about lack of some data in sysinfo for non-legacy community version PR: [#1208](https://github.com/neo4j/neo4j-browser/pull/1208)
 
+- Add support for storing scripts as project files when in a desktop environment (for desktop versions that support it) PR: [#1209](https://github.com/neo4j/neo4j-browser/pull/1209)
+
 - Initial Monaco Editor implementation PR: [#1213](https://github.com/neo4j/neo4j-browser/pull/1213)
+
+- Add favorites and saved scripts from result frame PR: [#1211](https://github.com/neo4j/neo4j-browser/pull/1211)
 
 - Do not store connection passwords in local storage before receiving neo4j config PR: [#1219](https://github.com/neo4j/neo4j-browser/pull/1219)
 
