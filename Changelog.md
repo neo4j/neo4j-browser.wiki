@@ -1,4 +1,29 @@
 
+## 4.2.1
+
+- Fix for fullscreen not growing to full size PR: [#1231](https://github.com/neo4j/neo4j-browser/pull/1231)
+
+- Disable test for feature not in aura PR: [#1236](https://github.com/neo4j/neo4j-browser/pull/1236)
+
+- Update cypher editor with new keywords PR: [#1240](https://github.com/neo4j/neo4j-browser/pull/1240)
+
+- Update "create index" examples to use new syntax PR: [#1239](https://github.com/neo4j/neo4j-browser/pull/1239)
+
+- Add color to relationships in sidebar PR: [#1232](https://github.com/neo4j/neo4j-browser/pull/1232)
+
+- Fix issue where users couldn't be added when on a cluster PR: [#1238](https://github.com/neo4j/neo4j-browser/pull/1238)
+
+- Update connection form to better reflect aura usage PR: [#1235](https://github.com/neo4j/neo4j-browser/pull/1235)
+
+- Removed information about creating a new db in :play movies PR: [#1245](https://github.com/neo4j/neo4j-browser/pull/1245)
+
+- Allow zoom buttons on small frames (with settings config) PR: [#1246](https://github.com/neo4j/neo4j-browser/pull/1246)
+
+- Add `:server disconnect` link to the sidebar PR: [#1252](https://github.com/neo4j/neo4j-browser/pull/1252)
+
+- Update documentation drawer look & feel PR: [#1250](https://github.com/neo4j/neo4j-browser/pull/1250)
+
+
 ## 4.1.3
 
 - Add useragent when to neo4j-driver config PR: [#1195](https://github.com/neo4j/neo4j-browser/pull/1195)
