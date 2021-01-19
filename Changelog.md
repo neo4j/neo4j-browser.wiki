@@ -1,4 +1,11 @@
 
+## 4.2.2
+
+- Bump Neo4j driver to 4.2.2 PR: [#1265](https://github.com/neo4j/neo4j-browser/pull/1265)
+
+- Update how browser detects and behaves in different environments (Aura) PR: [#1266](https://github.com/neo4j/neo4j-browser/pull/1266)
+
+
 ## 4.2.1
 
 - Fix for fullscreen not growing to full size PR: [#1231](https://github.com/neo4j/neo4j-browser/pull/1231)
