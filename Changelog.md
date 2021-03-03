@@ -1,4 +1,19 @@
 
+## 4.2.3
+
+- Make commands editable and re-usable PR: [#1268](https://github.com/neo4j/neo4j-browser/pull/1268)
+
+- Improve performance when receiving large query results PR: [#1274](https://github.com/neo4j/neo4j-browser/pull/1274)
+
+- Frame button interaction changes PR: [#1280](https://github.com/neo4j/neo4j-browser/pull/1280)
+
+- Canny Support PR: [#1282](https://github.com/neo4j/neo4j-browser/pull/1282)
+
+- Favorites ux refresh PR: [#1278](https://github.com/neo4j/neo4j-browser/pull/1278)
+
+- Updated :play intro with new screenshots and text. PR: [#1283](https://github.com/neo4j/neo4j-browser/pull/1283)
+
+
 ## 4.2.2
 
 - Bump Neo4j driver to 4.2.2 PR: [#1265](https://github.com/neo4j/neo4j-browser/pull/1265)
