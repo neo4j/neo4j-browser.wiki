@@ -1,15 +1,28 @@
 
+## 4.2.4
+
+- Fix favorites sidebar bug PR: [#1308](https://github.com/neo4j/neo4j-browser/pull/1308)
+
+
 ## 4.2.3
 
+- Introducing new editor 🎉 powered by Monaco PR: [#1248](https://github.com/neo4j/neo4j-browser/pull/1248)
+
 - Make commands editable and re-usable PR: [#1268](https://github.com/neo4j/neo4j-browser/pull/1268)
+
+- Fix bug on Bolt URL scheme changing on refresh PR: [#1269](https://github.com/neo4j/neo4j-browser/pull/1269)
 
 - Improve performance when receiving large query results PR: [#1274](https://github.com/neo4j/neo4j-browser/pull/1274)
 
 - Frame button interaction changes PR: [#1280](https://github.com/neo4j/neo4j-browser/pull/1280)
 
+- Fix bug when closing a frame with a running query PR: [#1281](https://github.com/neo4j/neo4j-browser/pull/1281)
+
 - Canny Support PR: [#1282](https://github.com/neo4j/neo4j-browser/pull/1282)
 
 - Favorites ux refresh PR: [#1278](https://github.com/neo4j/neo4j-browser/pull/1278)
+
+- Fix dragging favorites outside of folders PR: [#1286](https://github.com/neo4j/neo4j-browser/pull/1286)
 
 - Updated :play intro with new screenshots and text. PR: [#1283](https://github.com/neo4j/neo4j-browser/pull/1283)
 
