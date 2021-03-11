@@ -1,4 +1,21 @@
 
+## 4.2.5
+
+- add workaround to squashed command palette in small cypher editors PR: [#1312](https://github.com/neo4j/neo4j-browser/pull/1312)
+
+- autoclose single quotes in cypher editor PR: [#1307](https://github.com/neo4j/neo4j-browser/pull/1307)
+
+- Fix ligatures text view PR: [#1306](https://github.com/neo4j/neo4j-browser/pull/1306)
+
+- Cypher editor font weight PR: [#1314](https://github.com/neo4j/neo4j-browser/pull/1314)
+
+- Display Cypher warnings on correct positions PR: [#1313](https://github.com/neo4j/neo4j-browser/pull/1313)
+
+- Populate editor with clicked text like before PR: [#1317](https://github.com/neo4j/neo4j-browser/pull/1317)
+
+- reset editor history position on set content PR: [#1316](https://github.com/neo4j/neo4j-browser/pull/1316)
+
+
 ## 4.2.4
 
 - Fix favorites sidebar bug PR: [#1308](https://github.com/neo4j/neo4j-browser/pull/1308)
