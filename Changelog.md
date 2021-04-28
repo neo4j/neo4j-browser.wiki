@@ -1,19 +1,34 @@
 
+## 4.2.6
+
+- Remove "Are you sure you want to close this" modal PR: [#1355](https://github.com/neo4j/neo4j-browser/pull/1355)
+
+- Give monaco search widget proper focus PR: [#1367](https://github.com/neo4j/neo4j-browser/pull/1367)
+
+- Add guides to sidebar PR: [#1354](https://github.com/neo4j/neo4j-browser/pull/1354)
+
+- Use last db instead of default db where possible PR: [#1370](https://github.com/neo4j/neo4j-browser/pull/1370)
+
+- Add aura promotion in community PR: [#1378](https://github.com/neo4j/neo4j-browser/pull/1378)
+
+- Neo4j Logo updates PR: [#1379](https://github.com/neo4j/neo4j-browser/pull/1379)
+
+
 ## 4.2.5
 
-- add workaround to squashed command palette in small cypher editors PR: [#1312](https://github.com/neo4j/neo4j-browser/pull/1312)
+- Fix issue where Monaco command palette would be partially hidden PR: [#1312](https://github.com/neo4j/neo4j-browser/pull/1312)
 
-- autoclose single quotes in cypher editor PR: [#1307](https://github.com/neo4j/neo4j-browser/pull/1307)
+- Auto-close single quotes in cypher editor PR: [#1307](https://github.com/neo4j/neo4j-browser/pull/1307)
 
-- Fix ligatures text view PR: [#1306](https://github.com/neo4j/neo4j-browser/pull/1306)
+- Fix text view font issues PR: [#1306](https://github.com/neo4j/neo4j-browser/pull/1306)
 
-- Cypher editor font weight PR: [#1314](https://github.com/neo4j/neo4j-browser/pull/1314)
+- Fix regressions in editor font weight PR: [#1314](https://github.com/neo4j/neo4j-browser/pull/1314)
 
-- Display Cypher warnings on correct positions PR: [#1313](https://github.com/neo4j/neo4j-browser/pull/1313)
+- Improve cypher editor warnings positions PR: [#1313](https://github.com/neo4j/neo4j-browser/pull/1313)
 
-- Populate editor with clicked text like before PR: [#1317](https://github.com/neo4j/neo4j-browser/pull/1317)
+- Restore previous behavior for clicking to edit favorite content PR: [#1317](https://github.com/neo4j/neo4j-browser/pull/1317)
 
-- reset editor history position on set content PR: [#1316](https://github.com/neo4j/neo4j-browser/pull/1316)
+- Fix an issue with query history not being reset in some cases PR: [#1316](https://github.com/neo4j/neo4j-browser/pull/1316)
 
 
 ## 4.2.4
@@ -23,7 +38,7 @@
 
 ## 4.2.3
 
-- Introducing new editor 🎉 powered by Monaco PR: [#1248](https://github.com/neo4j/neo4j-browser/pull/1248)
+- Introducing new editor powered by Monaco PR: [#1248](https://github.com/neo4j/neo4j-browser/pull/1248)
 
 - Make commands editable and re-usable PR: [#1268](https://github.com/neo4j/neo4j-browser/pull/1268)
 
