@@ -1,4 +1,15 @@
 
+## 4.3.0
+
+- Add 4.3 cypher keywords PR: [#1411](https://github.com/neo4j/neo4j-browser/pull/1411)
+
+- Add support for home database PR: [#1410](https://github.com/neo4j/neo4j-browser/pull/1410)
+
+- Upgrade to driver 4.3.0 PR: [#1414](https://github.com/neo4j/neo4j-browser/pull/1414)
+
+- add support for browser.retain_editor_history setting PR: [#1419](https://github.com/neo4j/neo4j-browser/pull/1419)
+
+
 ## 4.2.6
 
 - Remove "Are you sure you want to close this" modal PR: [#1355](https://github.com/neo4j/neo4j-browser/pull/1355)
