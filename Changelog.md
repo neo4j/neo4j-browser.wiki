@@ -1,4 +1,21 @@
 
+## 4.3.1
+
+- Re-add populating main editor with cmd+click PR: [#1403](https://github.com/neo4j/neo4j-browser/pull/1403)
+
+- Fix issue where sandbox showed "Connecting.." banner even when connected PR: [#1415](https://github.com/neo4j/neo4j-browser/pull/1415)
+
+- Frame UI updates including new frame button positions PR: [#1427](https://github.com/neo4j/neo4j-browser/pull/1427)
+
+- Improve styling of new sidebar guides PR: [#1406](https://github.com/neo4j/neo4j-browser/pull/1406)
+
+- Fix graph visualization performance issues for nodes with long captions PR: [#1429](https://github.com/neo4j/neo4j-browser/pull/1429)
+
+- Bump driver to 4.3.1 PR: [#1432](https://github.com/neo4j/neo4j-browser/pull/1432)
+
+- Focus reusable editor on edit PR: [#1437](https://github.com/neo4j/neo4j-browser/pull/1437)
+
+
 ## 4.3.0
 
 - Add 4.3 cypher keywords PR: [#1411](https://github.com/neo4j/neo4j-browser/pull/1411)
@@ -7,7 +24,7 @@
 
 - Upgrade to driver 4.3.0 PR: [#1414](https://github.com/neo4j/neo4j-browser/pull/1414)
 
-- add support for browser.retain_editor_history setting PR: [#1419](https://github.com/neo4j/neo4j-browser/pull/1419)
+- Add support for browser.retain_editor_history setting PR: [#1419](https://github.com/neo4j/neo4j-browser/pull/1419)
 
 
 ## 4.2.6
