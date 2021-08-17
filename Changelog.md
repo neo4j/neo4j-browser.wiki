@@ -1,4 +1,35 @@
 
+## 4.3.2
+
+- Fix bug where whitespace was not preserved in result PR: [#1439](https://github.com/neo4j/neo4j-browser/pull/1439)
+
+- Replace gifs with compressed mp4 PR: [#1412](https://github.com/neo4j/neo4j-browser/pull/1412)
+
+- Improve movement in wrapped lines PR: [#1450](https://github.com/neo4j/neo4j-browser/pull/1450)
+
+- Improve table view PR: [#1453](https://github.com/neo4j/neo4j-browser/pull/1453)
+
+- Add hash to filenames of webpack split/chunk bundles, to prevent crash on switching browser versions PR: [#1458](https://github.com/neo4j/neo4j-browser/pull/1458)
+
+- Refresh plan statistics after re-run the query PR: [#1455](https://github.com/neo4j/neo4j-browser/pull/1455)
+
+- Prevent crash on database connection lost PR: [#1463](https://github.com/neo4j/neo4j-browser/pull/1463)
+
+- Update csv export serializer to escape newlines PR: [#1470](https://github.com/neo4j/neo4j-browser/pull/1470)
+
+- Increase zoom limits and individual steps PR: [#1464](https://github.com/neo4j/neo4j-browser/pull/1464)
+
+- Fix sysinfo frame, by reading new neo4j settings PR: [#1473](https://github.com/neo4j/neo4j-browser/pull/1473)
+
+- Add export option to favorite folder PR: [#1483](https://github.com/neo4j/neo4j-browser/pull/1483)
+
+- do not allow sysinfo command when using system db PR: [#1487](https://github.com/neo4j/neo4j-browser/pull/1487)
+
+- Fix css issues with fullscreen where bottom bar was hidden PR: [#1467](https://github.com/neo4j/neo4j-browser/pull/1467)
+
+- Preview of SSO for browser PR: [#1478](https://github.com/neo4j/neo4j-browser/pull/1478)
+
+
 ## 4.3.1
 
 - Re-add populating main editor with cmd+click PR: [#1403](https://github.com/neo4j/neo4j-browser/pull/1403)
