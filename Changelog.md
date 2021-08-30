@@ -1,4 +1,13 @@
 
+## 4.3.3
+
+- Fix issues with trailing spaces in commands PR: [#1503](https://github.com/neo4j/neo4j-browser/pull/1503)
+
+- Fix incorrect warnings about missing params in cypher queries PR: [#1504](https://github.com/neo4j/neo4j-browser/pull/1504)
+
+- Fix main editor fullscreen resize bug PR: [#1512](https://github.com/neo4j/neo4j-browser/pull/1512)
+
+
 ## 4.3.2
 
 - Fix bug where whitespace was not preserved in result PR: [#1439](https://github.com/neo4j/neo4j-browser/pull/1439)
