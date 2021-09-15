@@ -1,4 +1,9 @@
 
+## 4.3.4
+
+- Include pathname in redirect to fix SSO PR: [#1528](https://github.com/neo4j/neo4j-browser/pull/1528)
+
+
 ## 4.3.3
 
 - Fix issues with trailing spaces in commands PR: [#1503](https://github.com/neo4j/neo4j-browser/pull/1503)
